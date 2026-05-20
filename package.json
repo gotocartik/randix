@@ -31,7 +31,9 @@
     "typescript",
     "utility",
     "random-string",
-    "random-number"
+    "random-number",
+    "crypto",
+    "secure-random"
   ],
   "author": "Karthik",
   "license": "MIT",

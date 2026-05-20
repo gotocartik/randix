@@ -1,5 +1,8 @@
 # randixjs
 
+[![npm](https://img.shields.io/npm/dt/randixjs)](https://www.npmjs.com/package/randixjs)
+[![npm](https://img.shields.io/npm/dw/randixjs)](https://www.npmjs.com/package/randixjs)
+
 Modern random generation toolkit.
 
 ## Install
